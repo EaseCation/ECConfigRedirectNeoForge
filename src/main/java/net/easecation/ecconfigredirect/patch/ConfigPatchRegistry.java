@@ -21,6 +21,11 @@ public final class ConfigPatchRegistry {
                     WARN_AND_CONTINUE,
                     BundledDefaultConfigsPatch::apply),
             new ConfigPatchDefinition(
+                    "disable-immediatelyfast-map-atlas",
+                    Set.of("immediatelyfast"),
+                    WARN_AND_CONTINUE,
+                    ImmediatelyFastMapAtlasPatch::apply),
+            new ConfigPatchDefinition(
                     "bridge-sodium-mixin-config",
                     Set.of("sodium"),
                     WARN_AND_CONTINUE,

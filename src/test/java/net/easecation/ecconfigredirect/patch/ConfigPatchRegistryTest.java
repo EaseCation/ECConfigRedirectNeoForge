@@ -29,6 +29,7 @@ class ConfigPatchRegistryTest {
                 List.of(
                         "migrate-legacy-configs",
                         "install-bundled-defaults",
+                        "disable-immediatelyfast-map-atlas",
                         "bridge-sodium-mixin-config",
                         "migrate-legacy-resource-packs",
                         "migrate-legacy-iris-shader-packs",
